@@ -1,0 +1,75 @@
+﻿# =========================
+# Angular / Node (frontend)
+# =========================
+front-end/node_modules/
+front-end/dist/
+front-end/.angular/
+front-end/.angular/cache/
+**/node_modules/
+**/dist/
+**/.angular/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Java / Spring Boot / Maven (backend)
+# =========================
+back-end/target/
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# =========================
+# IDE / Editors
+# =========================
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.sublime-workspace
+.settings/
+.project
+.classpath
+.factorypath
+
+# =========================
+# Build / Coverage / Temp
+# =========================
+build/
+coverage/
+tmp/
+out/
+.tmp/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Secrets / Env / Credentials
+# =========================
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*credentials*
+*secret*.json
+*secret*.yml
+*secret*.yaml
+application-local*.properties
+application-local*.yml
+application-local*.yaml
