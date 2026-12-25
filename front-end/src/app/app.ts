@@ -1,8 +1,7 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-
+import { ShipmentGrid } from './shipment-grid/shipment-grid';
 @Component({
-  imports: [RouterOutlet],
+  imports: [ShipmentGrid],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
